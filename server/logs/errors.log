@@ -1,0 +1,2 @@
+{"timestamp":"2025-08-11T16:20:07.757Z","level":"ERROR","module":"PAGES","message":"Ошибка скачивания страницы","data":{"url":"https://html.com/","error":"Request failed with status code 403"}}
+{"timestamp":"2025-08-11T16:48:45.307Z","level":"ERROR","module":"PAGES","message":"Ошибка скачивания страницы","data":{"url":"html.com","error":"Invalid URL"}}

@@ -1,0 +1,16 @@
+{"timestamp":"2025-08-05T00:00:20.290Z","level":"WEBHOOK","module":"WEBHOOK","message":"Новый входящий запрос","data":{"member_id":"mem-001","message_length":34,"role":"user","ip":"::1"}}
+{"timestamp":"2025-08-05T00:00:25.576Z","level":"WEBHOOK","module":"WEBHOOK","message":"Запрос успешно обработан","data":{"member_id":"mem-001","chat_id":"68914994ca2cabd4a68d21d9","message_count":1,"n8n_success":true}}
+{"timestamp":"2025-08-05T11:09:58.655Z","level":"WEBHOOK","module":"WEBHOOK","message":"Новый входящий запрос","data":{"member_id":"mem-123","message_length":20,"role":"user","ip":"::1"}}
+{"timestamp":"2025-08-05T11:10:01.736Z","level":"WEBHOOK","module":"WEBHOOK","message":"Запрос успешно обработан","data":{"member_id":"mem-123","chat_id":"6891480aca430e1c3221c398","message_count":2,"n8n_success":true}}
+{"timestamp":"2025-08-05T11:11:09.837Z","level":"WEBHOOK","module":"WEBHOOK","message":"Новый входящий запрос","data":{"member_id":"mem-1231","message_length":22,"role":"user","ip":"::1"}}
+{"timestamp":"2025-08-05T11:11:13.262Z","level":"WEBHOOK","module":"WEBHOOK","message":"Запрос успешно обработан","data":{"member_id":"mem-1231","chat_id":"6891e6cd14ebe8f30ce1248c","message_count":1,"n8n_success":true}}
+{"timestamp":"2025-08-05T11:13:20.387Z","level":"WEBHOOK","module":"WEBHOOK","message":"Новый входящий запрос","data":{"member_id":"mem-132","message_length":18,"role":"user","ip":"::1"}}
+{"timestamp":"2025-08-05T11:13:23.183Z","level":"WEBHOOK","module":"WEBHOOK","message":"Запрос успешно обработан","data":{"member_id":"mem-132","chat_id":"6891e7509fecb06dee33a130","message_count":1,"n8n_success":true}}
+{"timestamp":"2025-08-05T11:15:14.036Z","level":"WEBHOOK","module":"WEBHOOK","message":"Новый входящий запрос","data":{"member_id":"mem-001","message_length":17,"role":"user","ip":"::1"}}
+{"timestamp":"2025-08-05T11:15:17.201Z","level":"WEBHOOK","module":"WEBHOOK","message":"Запрос успешно обработан","data":{"member_id":"mem-001","chat_id":"68914994ca2cabd4a68d21d9","message_count":2,"n8n_success":true}}
+{"timestamp":"2025-08-05T11:17:07.640Z","level":"WEBHOOK","module":"WEBHOOK","message":"Новый входящий запрос","data":{"member_id":"mem-124","message_length":60,"role":"user","ip":"::1"}}
+{"timestamp":"2025-08-05T11:17:09.757Z","level":"WEBHOOK","module":"WEBHOOK","message":"Запрос успешно обработан","data":{"member_id":"mem-124","chat_id":"6891e8339fecb06dee33a138","message_count":1,"n8n_success":true}}
+{"timestamp":"2025-08-05T11:19:04.008Z","level":"WEBHOOK","module":"WEBHOOK","message":"Новый входящий запрос","data":{"member_id":"mem-421","message_length":17,"role":"user","ip":"::1"}}
+{"timestamp":"2025-08-05T11:19:06.193Z","level":"WEBHOOK","module":"WEBHOOK","message":"Запрос успешно обработан","data":{"member_id":"mem-421","chat_id":"6891e8a80ad4edc853187f52","message_count":1,"n8n_success":true}}
+{"timestamp":"2025-08-05T11:22:01.151Z","level":"WEBHOOK","module":"WEBHOOK","message":"Новый входящий запрос","data":{"member_id":"mem-450","message_length":18,"role":"user","ip":"::1"}}
+{"timestamp":"2025-08-05T11:22:03.868Z","level":"WEBHOOK","module":"WEBHOOK","message":"Запрос успешно обработан","data":{"member_id":"mem-450","chat_id":"6891e9591a76e4808eb8c292","message_count":1,"n8n_success":true}}

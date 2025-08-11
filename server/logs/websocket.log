@@ -1,0 +1,2 @@
+{"timestamp":"2025-08-05T00:00:25.601Z","level":"WS","module":"WEBSOCKET","message":"AI ответ отправлен в WebSocket комнату","data":{"member_id":"mem-001","room":"member_mem-001","response_length":195,"timestamp":"2025-08-05T00:00:26.609Z"}}
+{"timestamp":"2025-08-05T11:22:03.975Z","level":"WS","module":"WEBSOCKET","message":"AI ответ отправлен в WebSocket комнату","data":{"member_id":"mem-450","room":"member_mem-450","response_length":110,"timestamp":"2025-08-05T11:22:05.234Z"}}

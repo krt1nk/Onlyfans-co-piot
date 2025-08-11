@@ -1,0 +1,29 @@
+{"timestamp":"2025-08-04T23:59:54.452Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-05T00:00:20.334Z","level":"INFO","module":"WEBHOOK","message":"Создание нового чата","data":{"member_id":"mem-001"}}
+{"timestamp":"2025-08-05T11:09:22.856Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-05T11:11:09.885Z","level":"INFO","module":"WEBHOOK","message":"Создание нового чата","data":{"member_id":"mem-1231"}}
+{"timestamp":"2025-08-05T11:13:08.966Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-05T11:13:20.433Z","level":"INFO","module":"WEBHOOK","message":"Создание нового чата","data":{"member_id":"mem-132"}}
+{"timestamp":"2025-08-05T11:17:07.679Z","level":"INFO","module":"WEBHOOK","message":"Создание нового чата","data":{"member_id":"mem-124"}}
+{"timestamp":"2025-08-05T11:18:59.115Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-05T11:19:04.057Z","level":"INFO","module":"WEBHOOK","message":"Создание нового чата","data":{"member_id":"mem-421"}}
+{"timestamp":"2025-08-05T11:21:46.678Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-05T11:22:01.204Z","level":"INFO","module":"WEBHOOK","message":"Создание нового чата","data":{"member_id":"mem-450"}}
+{"timestamp":"2025-08-05T11:25:17.095Z","level":"WARN","module":"MONGODB","message":"MongoDB отключена","data":null}
+{"timestamp":"2025-08-11T15:06:07.397Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-11T15:06:46.498Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-11T16:05:08.473Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-11T16:19:02.468Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-11T16:20:07.578Z","level":"INFO","module":"PAGES","message":"Получен запрос на обработку страницы","data":{"url":"https://html.com/","timestamp":"2025-08-11T16:20:05.482Z","has_html":false,"html_length":0}}
+{"timestamp":"2025-08-11T16:20:07.579Z","level":"INFO","module":"PAGES","message":"Скачиваем HTML страницы","data":{"url":"https://html.com/"}}
+{"timestamp":"2025-08-11T16:20:07.756Z","level":"ERROR","module":"PAGES","message":"Ошибка скачивания страницы","data":{"url":"https://html.com/","error":"Request failed with status code 403"}}
+{"timestamp":"2025-08-11T16:48:28.065Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-11T16:48:45.302Z","level":"INFO","module":"PAGES","message":"Получен запрос на обработку страницы","data":{"url":"html.com","timestamp":"2025-08-11T16:48:44.807Z","has_html":false,"html_length":0}}
+{"timestamp":"2025-08-11T16:48:45.302Z","level":"INFO","module":"PAGES","message":"Скачиваем HTML страницы","data":{"url":"html.com"}}
+{"timestamp":"2025-08-11T16:48:45.307Z","level":"ERROR","module":"PAGES","message":"Ошибка скачивания страницы","data":{"url":"html.com","error":"Invalid URL"}}
+{"timestamp":"2025-08-11T17:09:23.405Z","level":"INFO","module":"PAGES","message":"Получен запрос на обработку страницы","data":{"url":"http://localhost:5173/","timestamp":"2025-08-11T17:09:23.055Z","has_html":false,"html_length":0}}
+{"timestamp":"2025-08-11T17:09:23.405Z","level":"INFO","module":"PAGES","message":"Скачиваем HTML страницы","data":{"url":"http://localhost:5173/"}}
+{"timestamp":"2025-08-11T17:09:23.427Z","level":"INFO","module":"PAGES","message":"HTML успешно обработан","data":{"url":"http://localhost:5173/","title":"Vite + React + TS","html_length":621}}
+{"timestamp":"2025-08-11T19:28:32.173Z","level":"INFO","module":"SERVER","message":"Сервер запущен на порту 3000 с WebSocket поддержкой","data":{"port":"3000","node_env":"development","mongodb_connected":true}}
+{"timestamp":"2025-08-11T19:49:53.375Z","level":"WARN","module":"MONGODB","message":"MongoDB отключена","data":null}
+{"timestamp":"2025-08-11T19:51:03.936Z","level":"INFO","module":"MONGODB","message":"MongoDB переподключена","data":null}

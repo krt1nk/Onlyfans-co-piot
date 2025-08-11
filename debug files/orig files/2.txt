@@ -1,0 +1,110 @@
+const Chat = require('../models/chat');
+const connectDB = require('../utils/mongodb');
+const { sendToN8N } = require('../routes/sendToAI');
+
+async function handleWebhook(req, res) {
+  const { member_id, message, role = 'user' } = req.body;
+
+  if (!member_id || !message) {
+    return res.status(400).json({ error: 'member_id и message обязательны' });
+  }
+
+  const newMessage = { role, content: message, timestamp: new Date() };
+
+  try {
+    // Ищем документ по member_id
+    let chat = await Chat.findOne({ member_id });
+    let isNewChat = false;
+
+    if (!chat) {
+      // Создаём новый документ с правильной структурой
+      chat = new Chat({
+        member_id,
+        history: { messages: [newMessage] }
+      });
+      await chat.save();
+      isNewChat = true;
+      console.log('[MongoDB] Создан новый чат для member_id:', member_id);
+    } else {
+      // Добавляем сообщение в существующий чат
+      chat.history.messages.push(newMessage);
+      await chat.save();
+      console.log('[MongoDB] Сообщение добавлено в существующий чат:', member_id);
+    }
+
+    // После успешного сохранения в MongoDB отправляем в n8n
+    const n8nResult = await sendToN8N({
+      member_id: member_id,
+      role: role,
+      message: message,
+      timestamp: newMessage.timestamp,
+      chat_id: chat._id,
+      message_count: chat.history.messages.length,
+      messages: chat.history.messages, // Весь массив сообщений
+      is_new_chat: isNewChat
+    });
+
+    // Возвращаем ответ клиенту
+    res.status(200).json({ 
+      success: true, 
+      chat: chat,
+      n8n_sent: n8nResult.success,
+      n8n_status: n8nResult.status || n8nResult.error
+    });
+
+  } catch (error) {
+    console.error('[Webhook Error]', error.message);
+    res.status(500).json({ error: 'Ошибка при сохранении сообщения' });
+  }
+}
+
+// Новый endpoint для получения ответа от n8n/AI
+async function handleAIResponse(req, res) {
+  const { member_id, message, role = 'assistant' } = req.body;
+
+  if (!member_id || !message) {
+    return res.status(400).json({ error: 'member_id и message обязательны для AI ответа' });
+  }
+
+  const aiMessage = { role, content: message, timestamp: new Date() };
+
+  try {
+    // Ищем чат по member_id
+    let chat = await Chat.findOne({ member_id });
+
+    if (!chat) {
+      return res.status(404).json({ error: 'Чат не найден для member_id: ' + member_id });
+    }
+
+    // Добавляем ответ AI в историю
+    chat.history.messages.push(aiMessage);
+    await chat.save();
+
+    console.log(`[AI Response] Получен ответ для member_id: ${member_id}`);
+
+    // Отправляем WebSocket уведомление клиенту
+    const io = req.app.get('io');
+    io.to(`member_${member_id}`).emit('ai-response', {
+      member_id: member_id,
+      message: message,
+      role: role,
+      timestamp: aiMessage.timestamp,
+      chat_id: chat._id
+    });
+
+    console.log(`[WebSocket] Отправлено уведомление в комнату member_${member_id}`);
+
+    res.status(200).json({ 
+      success: true, 
+      message: 'AI ответ сохранен и отправлен через WebSocket',
+      chat_id: chat._id,
+      message_count: chat.history.messages.length
+    });
+
+  } catch (error) {
+    console.error('[AI Response Error]', error.message);
+    res.status(500).json({ error: 'Ошибка при сохранении AI ответа' });
+  }
+}
+
+module.exports = { handleWebhook, handleAIResponse };

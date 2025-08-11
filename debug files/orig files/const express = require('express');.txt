@@ -1,0 +1,27 @@
+const express = require('express');
+const router = express.Router();
+
+router.post('n8n-webhook', (req, res) = {
+  console.log('[N8N] Получен запрос на n8n-webhook');
+  console.log('[N8N] Body', req.body);
+  
+  const { member_id, ai_response, timestamp } = req.body;
+  
+  
+  console.log('[N8N] Получен результат', ai_response);
+  
+   Отправляем через WebSocket в нужную комнату
+  if (member_id) {
+    const io = req.app.get('io');
+    io.to(`member_${member_id}`).emit('ai-response', {
+      ai_response,
+      timestamp,
+      from 'n8n'
+    });
+    console.log(`[N8N] Результат отправлен в комнату member_${member_id}`);
+  }
+  
+  res.status(200).json({ success true, message 'Данные получены' });
+});
+
+module.exports = router;

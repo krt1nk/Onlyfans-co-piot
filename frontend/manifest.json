@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "ofai",
+  "version": "1.0.0",
+  "description": "ofai",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "Your Extension"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}

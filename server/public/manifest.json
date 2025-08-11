@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "OnlyFans AI Tester",
+  "version": "1.0",
+  "description": "Send messages to your OnlyFans AI bot.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "OnlyFans AI"
+  },
+  "permissions": ["activeTab"],
+  "host_permissions": ["http://localhost:3000/", "ws://localhost:3000/", "wss://localhost:3000/"]
+}

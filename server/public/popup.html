@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <title>OnlyFans AI</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Подключаем Socket.IO клиент -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.2/socket.io.js"></script>
+</head>
+<body>
+  <div class="tabs">
+    <button class="tab-button active" onclick="showTab('send')">Send Message</button>
+    <button class="tab-button" onclick="showTab('history')">Chat History</button>
+  </div>
+
+  <!-- Вкладка отправки сообщения -->
+  <div id="send-tab" class="tab-content active">
+    <h3>Send Message</h3>
+
+    <label for="member_id">Member ID:</label>
+    <input type="text" id="member_id" placeholder="" />
+
+    <br><br>
+    <label>Role:</label><br>
+    <input type="radio" name="role" value="user" checked /> User
+    <input type="radio" name="role" value="assistant" /> Assistant
+
+    <br><br>
+    <label for="message">Message:</label><br>
+    <textarea id="message"></textarea>
+
+    <br><br>
+    <button id="sendBtn">Send</button>
+
+    <h4>AI Response:</h4>
+    <div id="responseBox"></div>
+  </div>
+
+  <!-- Вкладка истории чата -->
+  <div id="history-tab" class="tab-content">
+    <h3>Chat History</h3>
+    
+    <label for="search_member_id">Member ID:</label>
+    <input type="text" id="search_member_id" placeholder="Enter member ID" />
+    <button id="loadChatBtn">Load Chat</button>
+    
+    <br><br>
+    <button id="loadAllChatsBtn">Load All Chats</button>
+
+    <div id="chatContainer">
+      <!-- Здесь будет отображаться история чата -->
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
